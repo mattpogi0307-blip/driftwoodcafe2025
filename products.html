@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Driftwood Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      color: #f4f4f4;
+      position: relative;
+      min-height: 100vh;
+    }
+    .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("assets/images/DriftwoodCafe1.png") center/cover no-repeat;
+      filter: blur(8px) brightness(0.5);
+      z-index: -1;
+    }
+    header {
+      background-color: rgba(0,0,0,0.85);
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      color: #27ae60;
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+    }
+    nav a {
+      color: #f4f4f4;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #27ae60;
+    }
+    .menu-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 20px;
+      background: rgba(0,0,0,0.65);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+    .menu-section h2 {
+      font-size: 36px;
+      color: #27ae60;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #222;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 15px 0 5px;
+      font-size: 20px;
+      color: #f4f4f4;
+    }
+    .card p {
+      margin: 0 0 20px;
+      color: #27ae60;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    footer {
+      background-color: rgba(0,0,0,0.85);
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="background"></div>
+
+  <header>
+    <h1>Driftwood Café</h1>
+    <nav>
+      <a href="home_page.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="products.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+
+      <!-- Drinks -->
+      <div class="card">
+        <img src="assets/images/DriftwoodBrewCoffee.png" alt="Driftwood Brewed Coffee">
+        <h3>Driftwood Brewed Coffee</h3>
+        <p>₱80</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/SeasideLatte.png" alt="Seaside Latte">
+        <h3>Seaside Latte</h3>
+        <p>₱110</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/CaramelTideMacchiato.png" alt="Caramel Tide Macchiato">
+        <h3>Caramel Tide Macchiato</h3>
+        <p>₱120</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/OceanMistMatchaLatte.png" alt="Ocean Mist Matcha Latte">
+        <h3>Ocean Mist Matcha Latte</h3>
+        <p>₱100</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/VanillaShoreIcedCoffee.png" alt="Vanilla Shore Iced Coffee">
+        <h3>Vanilla Shore Iced Coffee</h3>
+        <p>₱95</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/SaltedCaramelFrappe.png" alt="Salted Caramel Frappe">
+        <h3>Salted Caramel Frappe</h3>
+        <p>₱120</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/EspressoDriftShot.png" alt="Espresso Drift Shot">
+        <h3>Espresso Drift Shot</h3>
+        <p>₱70</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/CoconotBreezeColdBrew.png" alt="Coconut Breeze Cold Brew">
+        <h3>Coconut Breeze Cold Brew</h3>
+        <p>₱100</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/HazelnutHarborCappuccino.png" alt="Hazelnut Harbor Cappuccino">
+        <h3>Hazelnut Harbor Cappuccino</h3>
+        <p>₱115</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/MochaSunsetBliss.png" alt="Mocha Sunset Bliss">
+        <h3>Mocha Sunset Bliss</h3>
+        <p>₱120</p>
+      </div>
+
+      <!-- Food -->
+      <div class="card">
+        <img src="assets/images/DriftwoodClassicBurger.png" alt="Driftwood Classic Burger">
+        <h3>Driftwood Classic Burger</h3>
+        <p>₱180</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/ShorelineFries.png" alt="Shoreline Fries">
+        <h3>Shoreline Fries</h3>
+        <p>₱90</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/CoastalClubSandwich.png" alt="Coastal Club Sandwich">
+        <h3>Coastal Club Sandwich</h3>
+        <p>₱120</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/HarborNachos.png" alt="Harbor Nachos">
+        <h3>Harbor Nachos</h3>
+        <p>₱160</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/DriftwoodPepperoniPizza.png" alt="Driftwood Pepperoni Pizza">
+        <h3>Driftwood Pepperoni Pizza</h3>
+        <p>₱150</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/RusticGrilledCheese.png" alt="Rustic Grilled Cheese">
+        <h3>Rustic Grilled Cheese</h3>
+        <p>₱220</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/OceanBreezePancakes.png" alt="Ocean Breeze Pancakes">
+        <h3>Ocean Breeze Pancakes</h3>
+        <p>₱95</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/ChocolateDriftMuffin.png" alt="Chocolate Drift Muffin">
+        <h3>Chocolate Drift Muffin</h3>
+        <p>₱100</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/BrownSugarBrownies.png" alt="Brown Sugar Brownies">
+        <h3>Brown Sugar Brownies</h3>
+        <p>₱130</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/TropicalFruitParfait.png" alt="Tropical Fruit Parfait">
+        <h3>Tropical Fruit Parfait</h3>
+        <p>₱140</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Driftwood Café. All Rights Reserved.
+  </footer>
+</body>
+</html>

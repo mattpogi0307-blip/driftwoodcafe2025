@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driftwood Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Roboto',sans-serif;background:#1f1f1f;color:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    header{background:#2e2e2e;position:fixed;top:0;width:100%;z-index:1000;padding:15px 50px;display:flex;justify-content:space-between;align-items:center}
+    header h1{font-family:'Oswald',sans-serif;font-size:1.8rem;color:#4CAF50}
+    nav ul{display:flex;list-style:none;gap:25px}
+    nav ul li a{color:#fff;font-weight:500;transition:.3s}
+    nav ul li a:hover{color:#4CAF50}
+    .hero{height:100vh;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 20px;overflow:hidden}
+    .hero::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:url('assets/images/DriftwoodCafe1.png') center/cover no-repeat;filter:blur(6px) brightness(0.6);z-index:-2}
+    .hero::after{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:-1}
+    .hero h2{font-family:'Oswald',sans-serif;font-size:3rem;color:#fff;text-shadow:2px 2px 8px #000}
+    .hero p{max-width:600px;margin:20px auto;font-size:1.2rem;color:#dcdcdc}
+    .hero a{display:inline-block;margin-top:20px;padding:12px 30px;background:#4CAF50;color:#fff;border-radius:5px;font-weight:bold;transition:.3s}
+    .hero a:hover{background:#388e3c}
+    .features{padding:80px 50px;background:#fff;color:#2e2e2e;text-align:center}
+    .features h3{font-size:2rem;margin-bottom:20px;font-family:'Oswald',sans-serif;color:#2e2e2e}
+    .features p{max-width:700px;margin:0 auto 50px auto;color:#444}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+    .card{background:#2e2e2e;border-radius:10px;overflow:hidden;transition:.3s;box-shadow:0 6px 15px rgba(0,0,0,0.3)}
+    .card img{width:100%;height:200px;object-fit:cover}
+    .card h4{font-size:1.4rem;margin:15px;color:#4CAF50}
+    .card p{padding:0 15px 20px;color:#ccc}
+    .card:hover{transform:translateY(-10px)}
+    .cta{background:url('assets') center/cover no-repeat;padding:100px 20px;text-align:center;color:#fff;position:relative}
+    .cta::before{content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6)}
+    .cta h3{position:relative;font-size:2.5rem;font-family:'Oswald',sans-serif;margin-bottom:20px}
+    .cta a{position:relative;display:inline-block;padding:12px 30px;background:#4CAF50;color:#fff;border-radius:5px;font-weight:bold;transition:.3s}
+    .cta a:hover{background:#388e3c}
+    footer{background:#2e2e2e;padding:40px 20px;text-align:center;color:#aaa}
+    footer p{margin-bottom:10px}
+    footer a{color:#4CAF50;margin:0 8px;transition:.3s}
+    footer a:hover{color:#81c784}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Driftwood Café</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Relax & Recharge at Driftwood Café</h2>
+    <p>Your cozy spot for coffee, comfort, and conversations that flow.</p>
+    <a href="products.html">Explore Our Menu</a>
+  </section>
+
+  <section class="features">
+    <h3>Why Driftwood Café?</h3>
+    <p>Step into a space where rustic charm meets modern comfort. Whether you’re catching up with friends, working remotely, or enjoying a solo coffee moment, Driftwood Café is your perfect escape.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Coffee">
+        <h4>Signature Coffee</h4>
+        <p>Crafted from the finest beans, roasted to perfection, served with care.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80" alt="Food">
+        <h4>Comfort Food</h4>
+        <p>Hearty meals and light bites to keep you fueled throughout the day.</p>
+      </div>
+      <div class="card">
+        <img src="assets/images/DriftwoodCafe2.png" alt="Ambiance">
+        <h4>Cozy Ambiance</h4>
+        <p>A warm, welcoming space designed for both productivity and relaxation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h3>Find Your Calm at Driftwood Café</h3>
+    <a href="#">Visit Us Today</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Driftwood Café. All Rights Reserved.</p>
+    <p>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </p>
+  </footer>
+</body>
+</html>

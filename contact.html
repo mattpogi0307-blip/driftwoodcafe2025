@@ -1,0 +1,88 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us | Driftwood Café</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:'Roboto',sans-serif;color:#fff;background:#111;min-height:100vh}
+    .background{position:fixed;inset:0;background:url('assets/images/DriftwoodCafe1.png') center/cover no-repeat;filter:blur(8px) brightness(0.45);z-index:-1}
+    header{position:fixed;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 48px;background:rgba(0,0,0,0.65);backdrop-filter:blur(2px);z-index:100}
+    header h1{font-family:'Oswald',sans-serif;color:#4CAF50;font-size:1.5rem;letter-spacing:0.5px}
+    nav ul{display:flex;gap:22px;list-style:none}
+    nav a{color:#fff;text-decoration:none;font-weight:500;transition:color .18s}
+    nav a:hover{color:#4CAF50}
+    .container{max-width:980px;margin:120px auto;padding:34px;background:rgba(0,0,0,0.6);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .page-title{font-family:'Oswald',sans-serif;font-size:2rem;color:#fff;margin-bottom:8px}
+    .lead{color:#d7d7d7;margin-bottom:20px;font-size:16px}
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:28px}
+    form{display:flex;flex-direction:column;gap:12px}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.12);font-size:15px;background:rgba(255,255,255,0.95);color:#111;outline:none}
+    textarea{resize:vertical;min-height:140px}
+    input:focus,textarea:focus{box-shadow:0 0 0 5px rgba(76,175,80,0.08);border-color:#4CAF50}
+    .btn{padding:12px 18px;background:#4CAF50;color:#fff;border:none;border-radius:8px;font-weight:700;cursor:pointer;transition:background .18s}
+    .btn:hover{background:#388e3c}
+    .side-card{background:rgba(255,255,255,0.03);padding:18px;border-radius:10px;color:#e6e6e6}
+    .side-card h4{margin-bottom:8px;color:#4CAF50;font-family:'Oswald',sans-serif}
+    .info-row{display:flex;align-items:center;gap:10px;margin:8px 0;color:#d0d0d0}
+    .map{width:100%;height:200px;border-radius:8px;border:none;margin-top:12px}
+    footer{margin-top:28px;padding:22px 8px;text-align:center;color:#aaa;background:transparent}
+    @media(max-width:900px){.contact-grid{grid-template-columns:1fr;}.container{margin:100px 16px;padding:24px}}
+  </style>
+</head>
+<body>
+  <div class="background"></div>
+
+  <header>
+    <h1>Driftwood Café</h1>
+    <nav>
+      <ul>
+        <li><a href="home_page.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container" role="main">
+    <h2 class="page-title">Contact Us</h2>
+    <p class="lead">Questions, reservations, collabs, or just saying hi — drop us a message and we'll get back to you soon.</p>
+
+    <div class="contact-grid">
+      <form action="#" method="post" autocomplete="on">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <input type="tel" name="phone" placeholder="Phone (optional)">
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+
+      <aside class="side-card" aria-label="Contact information">
+        <h4>Get in touch</h4>
+        <div class="info-row">📍 <div>Driftwood Café, Nasugbu, Batangas</div></div>
+        <div class="info-row">📞 <div>+63 912 345 6789</div></div>
+        <div class="info-row">✉️ <div>Driftwoodcafe@email.com</div></div>
+        <div style="margin-top:14px;color:#cfcfcf;font-size:14px">
+          Open Daily: 7:00 AM – 10:00 PM
+        </div>
+        <iframe class="map" 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61615.45101972766!2d120.593!3d14.0735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd7e598a97bdfb%3A0x8a68f8a6a3db5171!2sNasugbu%20Beach!5e0!3m2!1sen!2sph!4v1695198888888" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          aria-hidden="false" 
+          title="Driftwood Café location - Nasugbu Beach">
+        </iframe>
+      </aside>
+    </div>
+
+    <footer>
+      © 2025 Driftwood Café. All Rights Reserved.
+    </footer>
+  </main>
+</body>
+</html>
